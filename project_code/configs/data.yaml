@@ -1,0 +1,15 @@
+# Study universe and window (maps to DataConfig).
+# ~2013-2023 aligns with FNSPID news coverage (ends 2023) and reliable Fear & Greed (2021+).
+start: "2013-01-01"
+end: "2023-12-31"
+
+# sector -> tickers. Kept small & liquid so the whole pipeline runs on a laptop.
+sectors:
+  Technology: [AAPL, MSFT, NVDA, GOOGL]
+  Energy: [XOM, CVX, COP]
+  Healthcare: [JNJ, PFE, UNH]
+
+# Sector ETFs + market benchmark: used for baselines and regime labelling.
+benchmarks: [SPY, XLK, XLE, XLV]
+vix_ticker: "^VIX"
+price_source: yfinance

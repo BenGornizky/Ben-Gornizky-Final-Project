@@ -1,0 +1,58 @@
+{
+ "Buy & hold": {
+  "seed": 2.0,
+  "sharpe_bull": 1.2217395274350613,
+  "share_bull": 0.7862714508580343,
+  "sharpe_bear": 0.7320997711742951,
+  "share_bear": 0.13000520020800832,
+  "sharpe_sideways": -1.4617822971765149,
+  "share_sideways": 0.08372334893395735,
+  "sharpe_high_fear": -0.5865651468990464,
+  "sharpe_calm": 1.442246161594964,
+  "info_ratio": null,
+  "complexity_adj": null,
+  "gp_depth": null
+ },
+ "GP": {
+  "seed": 2.0,
+  "sharpe_bull": 0.9312273894255029,
+  "share_bull": 0.7862714508580343,
+  "sharpe_bear": 0.5107511860823936,
+  "share_bear": 0.13000520020800832,
+  "sharpe_sideways": -1.2185968851331672,
+  "share_sideways": 0.08372334893395735,
+  "sharpe_high_fear": -0.658830513805777,
+  "sharpe_calm": 1.107126034162942,
+  "info_ratio": -0.5078375257671556,
+  "complexity_adj": -0.22862234899115624,
+  "gp_depth": 2.425
+ },
+ "Hybrid": {
+  "seed": 2.0,
+  "sharpe_bull": 0.6109906496856855,
+  "share_bull": 0.7862714508580343,
+  "sharpe_bear": 0.540968778974765,
+  "share_bear": 0.13000520020800832,
+  "sharpe_sideways": -1.1993757748573497,
+  "share_sideways": 0.08372334893395735,
+  "sharpe_high_fear": -0.62082645912564,
+  "sharpe_calm": 0.7704869281249492,
+  "info_ratio": -0.732861938161758,
+  "complexity_adj": null,
+  "gp_depth": null
+ },
+ "ML": {
+  "seed": 2.0,
+  "sharpe_bull": 0.7397115202342642,
+  "share_bull": 0.7862714508580343,
+  "sharpe_bear": 0.7575309312700298,
+  "share_bear": 0.13000520020800832,
+  "sharpe_sideways": -1.4754337896927696,
+  "share_sideways": 0.08372334893395735,
+  "sharpe_high_fear": -0.48748325089044603,
+  "sharpe_calm": 0.9052773815144469,
+  "info_ratio": -0.7532350282058774,
+  "complexity_adj": null,
+  "gp_depth": null
+ }
+}

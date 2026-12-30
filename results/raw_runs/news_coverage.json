@@ -1,0 +1,85 @@
+{
+ "total_headlines": 62572,
+ "summary": [
+  {
+   "ticker": "AAPL",
+   "headlines": 8198,
+   "days_with_news": 448,
+   "first": "2020-03-10",
+   "last": "2023-12-18",
+   "mean_score": -0.0114284316077828
+  },
+  {
+   "ticker": "COP",
+   "headlines": 6290,
+   "days_with_news": 2062,
+   "first": "2013-01-02",
+   "last": "2023-12-18",
+   "mean_score": 0.0451506562530994
+  },
+  {
+   "ticker": "CVX",
+   "headlines": 7776,
+   "days_with_news": 1764,
+   "first": "2016-08-04",
+   "last": "2023-12-18",
+   "mean_score": 0.0379046648740768
+  },
+  {
+   "ticker": "GOOGL",
+   "headlines": 10233,
+   "days_with_news": 1333,
+   "first": "2018-07-26",
+   "last": "2023-12-18",
+   "mean_score": 0.0366182103753089
+  },
+  {
+   "ticker": "JNJ",
+   "headlines": 2825,
+   "days_with_news": 1067,
+   "first": "2013-01-02",
+   "last": "2020-06-11",
+   "mean_score": 0.0944810211658477
+  },
+  {
+   "ticker": "MSFT",
+   "headlines": 7595,
+   "days_with_news": 414,
+   "first": "2022-04-27",
+   "last": "2023-12-18",
+   "mean_score": 0.0197403896600008
+  },
+  {
+   "ticker": "NVDA",
+   "headlines": 10923,
+   "days_with_news": 1548,
+   "first": "2013-01-02",
+   "last": "2023-12-18",
+   "mean_score": 0.060695968568325
+  },
+  {
+   "ticker": "PFE",
+   "headlines": 1795,
+   "days_with_news": 763,
+   "first": "2016-01-15",
+   "last": "2020-06-11",
+   "mean_score": 0.157423511147499
+  },
+  {
+   "ticker": "UNH",
+   "headlines": 389,
+   "days_with_news": 127,
+   "first": "2019-07-09",
+   "last": "2020-06-11",
+   "mean_score": 0.1300524622201919
+  },
+  {
+   "ticker": "XOM",
+   "headlines": 6548,
+   "days_with_news": 1208,
+   "first": "2018-06-28",
+   "last": "2023-12-18",
+   "mean_score": 0.0202791225165128
+  }
+ ]
+}

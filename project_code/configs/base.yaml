@@ -1,0 +1,3 @@
+# Global reproducibility (maps to ReproConfig).
+seed: 42
+deterministic: true

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data — raw snapshots and derived artifacts are large / reproducible; don't commit
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+!data/**/.gitkeep
+
+# Experiment outputs
+mlruns/
+outputs/
+reports/*.html
+*.parquet
+
+# OS
+.DS_Store

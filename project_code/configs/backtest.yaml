@@ -1,0 +1,15 @@
+# Backtest costs + walk-forward protocol (maps to BacktestConfig).
+costs:
+  commission_bps: 5.0   # per side
+  slippage_bps: 5.0
+  execution_lag: 1      # decide at close t, execute at t+1
+
+walkforward:
+  scheme: expanding     # or rolling
+  train_min: 756        # ~3 trading years minimum train
+  test_size: 126        # ~6 months per out-of-sample fold
+  step: 126
+  embargo: 21           # gap train->test; MUST be >= max horizon (label leakage guard)
+
+initial_capital: 100000.0
+allow_short: false

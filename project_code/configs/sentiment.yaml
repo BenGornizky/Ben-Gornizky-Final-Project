@@ -1,0 +1,12 @@
+# Psychological / sentiment signals (maps to SentimentConfig).
+# Tier A = long-horizon, reliable, free -> used in the ablation.
+# Tier B = fragile/optional. Tier C = NLP pipeline demonstration.
+# Toggling `enabled` is how the ablation study adds/removes the sentiment arm.
+sources:
+  - {name: vix,           tier: A, enabled: true}
+  - {name: put_call,      tier: A, enabled: true}
+  - {name: fear_greed,    tier: A, enabled: true}
+  - {name: behavioral,    tier: A, enabled: true,  params: {windows: [21, 63]}}
+  - {name: google_trends, tier: B, enabled: false, params: {keywords: [recession, "buy stocks"]}}
+  - {name: finbert,       tier: C, enabled: false, params: {dataset: fnspid}}
+  - {name: vader,         tier: C, enabled: false, params: {dataset: fnspid}}

@@ -1,0 +1,6 @@
+# Hybrid combiner (maps to HybridConfig).
+# filter   -> ML trade taken only when the GP boolean rule agrees (most interpretable)
+# feature  -> GP signal fed as an extra ML input (stacking): NOT IMPLEMENTED, raises
+# ensemble -> convex blend: ensemble_weight * P_up(ML) + (1-w) * GP_signal
+mode: filter
+ensemble_weight: 0.5

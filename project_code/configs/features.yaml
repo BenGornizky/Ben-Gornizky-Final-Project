@@ -1,0 +1,14 @@
+# Technical indicators + lag/rolling structure (maps to FeaturesConfig).
+# Indicator name -> kwargs. Features use data up to and including day t (lag 0 is
+# included); trades decided at the close of t are held from t+1 (no lookahead).
+indicators:
+  rsi:    {length: 14}
+  macd:   {fast: 12, slow: 26, signal: 9}
+  atr:    {length: 14}
+  sma:    {length: 50}
+  ema:    {length: 20}
+  bbands: {length: 20, std: 2.0}
+  adx:    {length: 14}
+
+lags: [1, 2, 3, 5]
+rolling_windows: [5, 10, 21]

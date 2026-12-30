@@ -1,0 +1,63 @@
+{
+ "placebo": {
+  "ML (P_up>P_down)": {
+   "actual": 0.3811769163385601,
+   "shift_mean": 0.41584915536494294,
+   "shift_pct": 0.47550000000000003,
+   "shift_share_above_95": 0.06,
+   "random_mean": 0.4058288148351121,
+   "random_pct": 0.4807999999999999,
+   "random_share_above_95": 0.04,
+   "n": 50,
+   "shift_stocks_above_half": 5,
+   "shift_wilcoxon_p": 0.65234375,
+   "random_stocks_above_half": 5,
+   "random_wilcoxon_p": 0.615234375,
+   "n_stocks": 10
+  },
+  "GP": {
+   "actual": 0.43098122202238814,
+   "shift_mean": 0.37604942216648607,
+   "shift_pct": 0.568,
+   "shift_share_above_95": 0.08,
+   "random_mean": 0.36975053203927616,
+   "random_pct": 0.5779000000000001,
+   "random_share_above_95": 0.08,
+   "n": 50,
+   "shift_stocks_above_half": 6,
+   "shift_wilcoxon_p": 0.1875,
+   "random_stocks_above_half": 7,
+   "random_wilcoxon_p": 0.1376953125,
+   "n_stocks": 10
+  },
+  "Hybrid (P_up>P_down & GP)": {
+   "actual": 0.20239515518013115,
+   "shift_mean": 0.23915995001114732,
+   "shift_pct": 0.47340000000000004,
+   "shift_share_above_95": 0.12,
+   "random_mean": 0.2304249028372685,
+   "random_pct": 0.47230000000000005,
+   "random_share_above_95": 0.1,
+   "n": 50,
+   "shift_stocks_above_half": 4,
+   "shift_wilcoxon_p": 0.6416015625,
+   "random_stocks_above_half": 4,
+   "random_wilcoxon_p": 0.6875,
+   "n_stocks": 10
+  }
+ },
+ "classifier": {
+  "corr": -0.0018476414801532298,
+  "acc": 0.374903796151846,
+  "majority": 0.41996879875195,
+  "auc_up": 0.5142168829135142,
+  "majority_min": 0.39729589183567343,
+  "majority_max": 0.43941757670306814,
+  "auc_min": 0.4784425950791882,
+  "auc_max": 0.5584502167034746,
+  "n": 50
+ },
+ "rules_total": 400,
+ "rules_using_fear_greed": 0,
+ "folds_with_fear_greed_available": 0
+}

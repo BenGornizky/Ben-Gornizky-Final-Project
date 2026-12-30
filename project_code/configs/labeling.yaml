@@ -1,0 +1,9 @@
+# Prediction targets (maps to LabelingConfig).
+# Directional label: up if fwd_return > +theta, down if < -theta, else neutral.
+# vol_scaled: theta = neutral_band_k * rolling_std(h-day returns, vol_window).
+horizon_short: 5
+horizon_medium: 21
+band_method: vol_scaled
+neutral_band_k: 0.5
+fixed_band: 0.01     # only used if band_method == fixed
+vol_window: 63

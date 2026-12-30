@@ -1,0 +1,48 @@
+{
+ "placebo": {
+  "Union (OR)": {
+   "actual": 0.5880372587160954,
+   "shift_mean": 0.5524386647969252,
+   "shift_pct": 0.5695,
+   "shift_share_above_95": 0.03333333333333333,
+   "random_mean": 0.5485955147198868,
+   "random_pct": 0.5666666666666668,
+   "random_share_above_95": 0.06666666666666667,
+   "n": 30,
+   "shift_stocks_above_half": 5,
+   "shift_wilcoxon_p": 0.1611328125,
+   "random_stocks_above_half": 5,
+   "random_wilcoxon_p": 0.2158203125,
+   "n_stocks": 10
+  },
+  "Soft vote": {
+   "actual": 0.50299306749168,
+   "shift_mean": 0.4801700759229134,
+   "shift_pct": 0.5426666666666667,
+   "shift_share_above_95": 0.1,
+   "random_mean": 0.5497044882299136,
+   "random_pct": 0.42133333333333334,
+   "random_share_above_95": 0.03333333333333333,
+   "n": 30,
+   "shift_stocks_above_half": 7,
+   "shift_wilcoxon_p": 0.2685546875,
+   "random_stocks_above_half": 3,
+   "random_wilcoxon_p": 0.8623046875,
+   "n_stocks": 10
+  }
+ },
+ "classifier": {
+  "corr": 0.0001493869007504996,
+  "acc": 0.3745536488126192,
+  "majority": 0.4199687987519501,
+  "auc_up": 0.5149247171505964,
+  "majority_min": 0.39729589183567343,
+  "majority_max": 0.43941757670306814,
+  "auc_min": 0.4817498591465397,
+  "auc_max": 0.5584502167034746,
+  "n": 30
+ },
+ "rules_total": 240,
+ "rules_using_fear_greed": 0,
+ "folds_with_fear_greed_available": 0
+}

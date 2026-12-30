@@ -1,0 +1,10 @@
+# LightGBM hyperparameters (primary ML model). Overrides make_gbm() defaults.
+# Conservative/regularised on purpose: financial signal is weak, so a greedy booster
+# just memorises noise.
+n_estimators: 300
+learning_rate: 0.03
+num_leaves: 31
+min_child_samples: 30
+subsample: 0.8
+colsample_bytree: 0.8
+reg_lambda: 1.0

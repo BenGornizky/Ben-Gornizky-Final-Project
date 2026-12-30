@@ -1,0 +1,128 @@
+{
+ "k": 3,
+ "clusters": {
+  "1": [
+   "XOM",
+   "CVX",
+   "COP",
+   "JNJ",
+   "PFE",
+   "UNH"
+  ],
+  "2": [
+   "MSFT",
+   "NVDA",
+   "GOOGL"
+  ],
+  "3": [
+   "AAPL"
+  ]
+ },
+ "seed": 1,
+ "per_stock": [
+  {
+   "ticker": "XOM",
+   "cluster": 1,
+   "size": 6,
+   "auc_pooled": 0.5037339380196524,
+   "sharpe_pooled": 0.2243451561488587,
+   "auc_single": 0.5325396825396825,
+   "sharpe_single": 0.17992463287385313
+  },
+  {
+   "ticker": "CVX",
+   "cluster": 1,
+   "size": 6,
+   "auc_pooled": 0.5163069224847516,
+   "sharpe_pooled": 0.1863170202668836,
+   "auc_single": 0.4888536053374391,
+   "sharpe_single": 0.42212186640661264
+  },
+  {
+   "ticker": "COP",
+   "cluster": 1,
+   "size": 6,
+   "auc_pooled": 0.5386640325966169,
+   "sharpe_pooled": 0.6959322111052626,
+   "auc_single": 0.4990060501296456,
+   "sharpe_single": -0.14265280439548125
+  },
+  {
+   "ticker": "JNJ",
+   "cluster": 1,
+   "size": 6,
+   "auc_pooled": 0.4724163007786032,
+   "sharpe_pooled": -0.3304488806799149,
+   "auc_single": 0.48260118490646586,
+   "sharpe_single": -0.07293386695459572
+  },
+  {
+   "ticker": "PFE",
+   "cluster": 1,
+   "size": 6,
+   "auc_pooled": 0.5233298636802568,
+   "sharpe_pooled": 0.06937336264054825,
+   "auc_single": 0.48964120442945114,
+   "sharpe_single": -0.36065291446802067
+  },
+  {
+   "ticker": "UNH",
+   "cluster": 1,
+   "size": 6,
+   "auc_pooled": 0.5518223567782604,
+   "sharpe_pooled": 0.36374922113554903,
+   "auc_single": 0.5554763332504546,
+   "sharpe_single": 0.5766273418691716
+  },
+  {
+   "ticker": "MSFT",
+   "cluster": 2,
+   "size": 3,
+   "auc_pooled": 0.5498857940854581,
+   "sharpe_pooled": 1.0203917578279231,
+   "auc_single": 0.5577861015003613,
+   "sharpe_single": 0.9312019809136998
+  },
+  {
+   "ticker": "NVDA",
+   "cluster": 2,
+   "size": 3,
+   "auc_pooled": 0.4971235687801693,
+   "sharpe_pooled": 0.9633937591797955,
+   "auc_single": 0.48780052701536736,
+   "sharpe_single": 0.7662133687748268
+  },
+  {
+   "ticker": "GOOGL",
+   "cluster": 2,
+   "size": 3,
+   "auc_pooled": 0.5257651664054664,
+   "sharpe_pooled": 0.6468505644022333,
+   "auc_single": 0.5583574973148937,
+   "sharpe_single": 0.4334851639853968
+  },
+  {
+   "ticker": "AAPL",
+   "cluster": 3,
+   "size": 1,
+   "auc_pooled": 0.5050562977561669,
+   "sharpe_pooled": 0.8460781787614353,
+   "auc_single": 0.5050712981831021,
+   "sharpe_single": 1.0258153603043203
+  }
+ ],
+ "auc": {
+  "pooled": 0.5184104241365401,
+  "single": 0.5157133484606865,
+  "diff": 0.0026970756758538605,
+  "p_wilcoxon": 0.921875,
+  "pooled_better_on": 4
+ },
+ "sharpe": {
+  "pooled": 0.46859823507885745,
+  "single": 0.37591501293097834,
+  "diff": 0.0926832221478791,
+  "p_wilcoxon": 0.6953125,
+  "pooled_better_on": 6
+ }
+}

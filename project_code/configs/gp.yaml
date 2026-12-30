@@ -1,0 +1,13 @@
+# Genetic Programming (maps to GPConfig).
+# Fitness = in-sample risk-adjusted return - parsimony_coef * tree_size.
+# max_depth is a hard bloat cap; multi-seed runs guard against lucky single runs.
+population: 400
+generations: 60
+max_depth: 6
+parsimony_coef: 0.001
+fitness_metric: sharpe   # or sortino
+multiobjective: false    # NSGA-II (Sharpe vs tree size): NOT IMPLEMENTED, true raises
+n_seeds: 5
+tournament_size: 7
+crossover_prob: 0.8
+mutation_prob: 0.15

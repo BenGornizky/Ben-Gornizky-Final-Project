@@ -1,0 +1,52 @@
+# Environments and caches
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Data: large and reproducible (see analysis_scripts/README.md, section 1)
+project_code/data/raw/*
+project_code/data/interim/*
+project_code/data/processed/*
+project_code/data/external/*
+!project_code/data/**/.gitkeep
+*.parquet
+*.pkl
+
+# Run logs and smoke tests
+*.log
+results/ml_models_test.json
+
+# Archives, backups, Office lock files
+*.zip
+.bak/
+~$*
+
+# Other students' proposals kept only as reference examples
+Car Accident Severity Classification Proposal*
+Project Proposal Or Bovan*
+Final Project Proposal - Multi Agent Social Interaction AIS Trajectory Prediction.*
+
+# Local helpers
+analysis_scripts/keep_awake.ps1
+
+# Windows reserved device name (AUX): cannot be opened on Windows
+**/aux.json
+
+# Kept local, not published: defense prep, proposals, college forms
+Defense_Presentation.*
+analysis_scripts/build_deck.py
+analysis_scripts/templates/deck.pptx
+project_code/docs/thesis/DEFENSE_QA.md
+Final Project Proposal*
+ProposalPresentationTemplate*
+בן גורניצקי - הגשת הצעת פרויקט גמר.pdf
+דף שער להצעה או דוח התקדמות.pdf
+חומר עזר לכתיבת עבודות גמר.pdf
+
+# Local clone of this repo
+Final-Project-Ben-Gornizky/
