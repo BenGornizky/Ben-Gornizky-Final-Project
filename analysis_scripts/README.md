@@ -70,7 +70,6 @@ PY ../analysis_scripts/fig_arch_final.py ../results/raw_runs/figs_final
 ```bash
 node build_final.js ../Final_Thesis.docx ../results/raw_runs
 node build_report.js ../Interim_Report_Draft.docx ../results/raw_runs/results3
-../project_code/.venv/Scripts/python.exe -I build_deck.py templates/deck.pptx ../results/raw_runs ../results ../Defense_Presentation.pptx
 ../project_code/.venv/Scripts/python.exe -I build_poster.py templates/poster.pptx ../results/raw_runs ../results ../Poster.pptx
 ```
 
