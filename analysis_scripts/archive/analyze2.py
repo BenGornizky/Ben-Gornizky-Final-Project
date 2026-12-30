@@ -20,7 +20,7 @@ aux["gp_size_mean"] = float(np.mean([r[2] for d in store.values() for r in d["ru
 seed0 = min(s for s, _ in store)
 aux["example_rules"] = [{"ticker": t, "rule": store[(seed0, t)]["rules"][-1][0]} for t in ("AAPL", "MSFT", "XOM")]
 aux["seed0"] = seed0
-(R / "aux.json").write_text(json.dumps(aux, indent=1), encoding="utf-8")
+(R / "run_info.json").write_text(json.dumps(aux, indent=1), encoding="utf-8")
 
 short = {"ML (P_up>0.5) [original]": "ML\n(orig. rule)", "ML (P_up>P_down)": "ML\n(corrected)", "GP": "GP",
          "Hybrid (P_up>0.5 & GP) [original]": "Hybrid\n(orig.)", "Hybrid (P_up>P_down & GP)": "Hybrid\n(corrected)",

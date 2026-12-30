@@ -30,7 +30,7 @@ With ten stocks the tests have limited power: a non-significant result means tha
 Setup and the full command list are in [`analysis_scripts/README.md`](analysis_scripts/README.md). In short:
 
 ```bash
-cd project_code && uv sync --extra deep        # Python 3.11 environment
+cd project_code && uv sync --extra deep --extra docs   # Python 3.11 environment
 uv run pytest -q                               # 38 tests, including no-look-ahead checks
 cd ../analysis_scripts && npm install          # docx package for the report builders
 ```

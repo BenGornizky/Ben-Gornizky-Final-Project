@@ -1,0 +1,21 @@
+{
+ "oos_start": "2016-05-04",
+ "oos_end": "2023-12-21",
+ "gp_depth_mean": 2.425,
+ "gp_size_mean": 7.266666666666667,
+ "example_rules": [
+  {
+   "ticker": "AAPL",
+   "rule": "(macd_diff_norm > atr_pct)"
+  },
+  {
+   "ticker": "MSFT",
+   "rule": "((((macd_diff_norm + close_to_sma_50) + (close_to_ema_20 - di_diff)) + (close_to_sma_50 - bb_pctb)) < (di_diff * sent_vix))"
+  },
+  {
+   "ticker": "XOM",
+   "rule": "(adx_14 < (sent_vix + sent_vix))"
+  }
+ ],
+ "seed0": 1
+}

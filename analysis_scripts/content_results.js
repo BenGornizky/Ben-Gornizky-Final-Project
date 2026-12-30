@@ -1,10 +1,10 @@
-// Results chapter, generated from variants.json / aux.json so every number comes from the run.
+// Results chapter, generated from variants.json / run_info.json so every number comes from the run.
 const fs = require("fs");
 const path = require("path");
 
 exports.build = (dir) => {
   const V = JSON.parse(fs.readFileSync(path.join(dir, "variants.json"), "utf8"));
-  const X = JSON.parse(fs.readFileSync(path.join(dir, "aux.json"), "utf8"));
+  const X = JSON.parse(fs.readFileSync(path.join(dir, "run_info.json"), "utf8"));
   const f2 = (x) => (Math.abs(x) < 0.005 ? "0.00" : x.toFixed(2));
   const pct = (x) => (100 * x).toFixed(1) + "%";
   const L1 = V.lag1, L2 = V.lag2, T = V.tests_lag1;

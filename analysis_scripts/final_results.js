@@ -7,7 +7,7 @@ const path = require("path");
 exports.build = (dir) => {
   const J = (...p) => { const f = path.join(dir, ...p); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null; };
   const R3 = (n) => J("results3", n);
-  const V = R3("variants.json"), X = R3("aux.json"), K = R3("skill.json"), A = R3("ablation.json"), E = R3("extra.json"), CH = R3("cup_handle.json");
+  const V = R3("variants.json"), X = R3("run_info.json"), K = R3("skill.json"), A = R3("ablation.json"), E = R3("extra.json"), CH = R3("cup_handle.json");
   const VL = J("large_none", "variants.json"), KL = J("large_none", "skill.json"), EL = J("large_none", "extra.json"), AL = J("large_ablation.json");
   const HZ = J("..", "horizons.json"), CL = J("..", "clustering.json");
   const f2 = (x) => (x === null || x === undefined ? "n/a" : Math.abs(x) < 0.005 ? "0.00" : x.toFixed(2));

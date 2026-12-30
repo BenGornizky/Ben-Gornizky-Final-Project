@@ -6,7 +6,7 @@ These scripts produce every result, table and figure of the thesis. They use the
 
 ```bash
 cd ../project_code
-uv sync --extra deep          # Python 3.11 environment (PyTorch, Transformers for FinBERT / LSTM)
+uv sync --extra deep --extra docs   # Python 3.11 (PyTorch, Transformers for FinBERT / LSTM; python-pptx for the poster)
 cd ../analysis_scripts
 npm install                   # docx package for the Word builders
 ```
